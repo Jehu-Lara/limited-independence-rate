@@ -1,0 +1,8 @@
+name = "limited_independence_rate"
+version = "2.5.0"
+defaultTargets = ["Rate"]
+
+[[lean_lib]]
+name = "Rate"
+srcDir = "lean"
+roots = ["Copias", "Velocidad"]
